@@ -621,3 +621,208 @@ body {
         font-size: 21px;
     }
 }
+
+
+/* =================================
+   PÁGINA DEL JUEGO
+================================= */
+
+.game-hero {
+    background-color: var(--rosa-claro);
+    padding: 75px 20px;
+}
+
+.game-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 60px);
+    color: var(--chocolate);
+    margin-bottom: 18px;
+}
+
+.game-hero p:last-child {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.game-section {
+    padding: 80px 15px;
+}
+
+.quiz-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: var(--blanco);
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(89, 65, 60, 0.08);
+}
+
+.quiz-heading {
+    margin-bottom: 35px;
+}
+
+.quiz-decoration {
+    color: var(--rosa-oscuro);
+    font-size: 35px;
+}
+
+.quiz-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--chocolate);
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.quiz-heading p {
+    font-size: 13px;
+}
+
+.quiz-progress-info {
+    display: flex;
+    justify-content: space-between;
+    color: var(--chocolate);
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.quiz-progress {
+    height: 9px;
+    background-color: var(--rosa-claro);
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.quiz-progress .progress-bar {
+    width: 0;
+    background-color: var(--rosa-oscuro);
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+.question-area h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--chocolate);
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.answer-options {
+    display: grid;
+    gap: 12px;
+}
+
+.answer-button {
+    background-color: var(--crema);
+    border: 1px solid #eadbd7;
+    color: var(--chocolate);
+    padding: 15px 18px;
+    border-radius: 10px;
+    text-align: left;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.answer-button:hover:not(:disabled) {
+    background-color: var(--rosa-claro);
+    border-color: var(--rosa-oscuro);
+}
+
+.answer-button:focus-visible {
+    outline: 3px solid var(--rosa-oscuro);
+    outline-offset: 3px;
+}
+
+.answer-button.correct {
+    background-color: #e5f2e5;
+    border-color: #77a77b;
+}
+
+.answer-button.incorrect {
+    background-color: #f8e3e3;
+    border-color: #c77c7c;
+}
+
+.answer-button:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.quiz-feedback {
+    min-height: 28px;
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.quiz-next-button {
+    display: block;
+    margin: 15px auto 0;
+}
+
+.quiz-next-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.quiz-result {
+    padding: 20px 0;
+}
+
+.quiz-result[hidden] {
+    display: none;
+}
+
+.result-icon {
+    color: var(--rosa-oscuro);
+    font-size: 55px;
+}
+
+.quiz-result h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--chocolate);
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.quiz-result p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.final-score {
+    color: var(--rosa-oscuro);
+    font-weight: 600;
+    font-size: 23px !important;
+    margin: 25px 0;
+}
+
+@media (max-width: 576px) {
+
+    .game-hero {
+        padding: 55px 15px;
+    }
+
+    .game-section {
+        padding: 50px 12px;
+    }
+
+    .quiz-container {
+        padding: 25px 18px;
+    }
+
+    .quiz-heading h2 {
+        font-size: 27px;
+    }
+
+    .question-area h3 {
+        font-size: 21px;
+    }
+
+    .answer-button {
+        padding: 13px;
+    }
+}
