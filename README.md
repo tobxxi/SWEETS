@@ -64,8 +64,8 @@ La utilización de Inteligencia Artificial funcionó como un recurso de apoyo du
 
 ## Documentación y presentación
 
-- [PDF de documentación del proyecto](docs/PDF%20—%20Documentación%20de%20Sweets.pdf)
-- [Presentación visual de apoyo](docs/Presentación%20visual%20Sweets.pdf)
+- [PDF de documentación del proyecto](docs/Sweets_documentacion.pdf)
+- [Presentación visual de apoyo](docs/Sweets_presentacion.pdf)
 
 ---
 
