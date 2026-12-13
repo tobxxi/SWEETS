@@ -17,7 +17,6 @@
 ## Funcionalidades:
 
 - Galería interactiva de postres
-- Recetas obtenidas mediante una API pública
 - Juego interactivo de preguntas
 - Formulario de contacto con validación
 
