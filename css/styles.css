@@ -1100,3 +1100,8 @@ body {
         padding: 22px;
     }
 }
+
+/* estado inicial de la barra de progreso */
+#progressBar {
+    width: 0%;
+}
