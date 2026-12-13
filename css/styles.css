@@ -1001,3 +1001,102 @@ body {
     }
 
 }
+
+
+/* ==========================
+   PÁGINA DE CRÉDITOS
+========================== */
+
+.creditos-page {
+    background-color: var(--crema);
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: var(--texto);
+}
+
+.creditos-hero {
+    background-color: var(--rosa-claro);
+    padding: 75px 20px;
+}
+
+.creditos-hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--chocolate);
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.creditos-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.creditos-subtitulo {
+    color: var(--rosa-oscuro);
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px !important;
+}
+
+.creditos-contenido {
+    max-width: 850px;
+    padding-top: 45px;
+    padding-bottom: 65px;
+}
+
+.creditos-card {
+    background-color: var(--blanco);
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 18px rgba(89, 65, 60, 0.07);
+}
+
+.creditos-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--rosa-oscuro);
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+}
+
+.creditos-card p,
+.creditos-card li {
+    line-height: 1.9;
+    font-size: 0.95rem;
+}
+
+.creditos-card ul {
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+.creditos-card li {
+    margin-bottom: 8px;
+}
+
+.creditos-agradecimiento {
+    background-color: var(--rosa-claro);
+}
+
+.creditos-final {
+    color: var(--rosa-oscuro);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem !important;
+    margin-top: 20px;
+}
+
+@media (max-width: 576px) {
+    .creditos-hero {
+        padding: 55px 18px;
+    }
+
+    .creditos-hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .creditos-card {
+        padding: 22px;
+    }
+}
