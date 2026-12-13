@@ -826,3 +826,178 @@ body {
         padding: 13px;
     }
 }
+
+/* =================================
+   PÁGINA DE CONTACTO
+================================= */
+
+.contact-hero {
+    padding: 75px 20px;
+    background-color: var(--rosa-claro);
+}
+
+.contact-hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--chocolate);
+    font-size: clamp(34px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.contact-hero > .container > p:last-child {
+    max-width: 620px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.contact-section {
+    padding: 75px 0;
+}
+
+.contact-note {
+    position: relative;
+    overflow: hidden;
+    padding: 38px 30px;
+    border-radius: 14px;
+    background-color: var(--rosa-claro);
+}
+
+.contact-note h2,
+.contact-form-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--chocolate);
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.contact-note > p:not(.eyebrow) {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.contact-decoration {
+    color: var(--rosa-oscuro);
+    font-family: 'Playfair Display', serif;
+    font-size: 100px;
+    line-height: 1;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.contact-small {
+    border-top: 1px solid rgba(183, 125, 134, 0.35);
+    padding-top: 20px;
+}
+
+.contact-form-card {
+    padding: 38px;
+    background-color: var(--blanco);
+    border: 1px solid var(--rosa-claro);
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(89, 65, 60, 0.06);
+}
+
+.contact-form-card .section-heading {
+    margin-bottom: 28px;
+}
+
+.contact-form-card .section-heading h2 {
+    margin-bottom: 10px;
+}
+
+.contact-form-card .section-heading > p:last-child {
+    font-size: 12px;
+}
+
+.contact-form-card .form-label {
+    color: var(--chocolate);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.contact-form-card .form-control,
+.contact-form-card .form-select {
+    min-height: 46px;
+    border: 1px solid #ead9d8;
+    border-radius: 8px;
+    color: var(--chocolate);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    padding: 11px 13px;
+}
+
+.contact-form-card textarea.form-control {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form-card .form-control:focus,
+.contact-form-card .form-select:focus {
+    border-color: var(--rosa-oscuro);
+    box-shadow: 0 0 0 0.2rem rgba(183, 125, 134, 0.16);
+}
+
+.contact-form-card .form-control::placeholder {
+    color: #b5a5a1;
+}
+
+.contact-form-card .invalid-feedback,
+.contact-form-card .form-text {
+    font-size: 11px;
+}
+
+.contact-submit {
+    border: 0;
+    min-width: 175px;
+}
+
+.contact-submit:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.contact-status {
+    min-height: 24px;
+    margin: 15px 0 0;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.status-success {
+    color: #397448;
+}
+
+.status-error {
+    color: #a33d45;
+}
+
+.contact-privacy {
+    margin: 8px 0 0;
+    color: var(--texto);
+    font-size: 10px;
+}
+
+.contact-honeypot {
+    position: absolute;
+    left: -5000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+@media (max-width: 767px) {
+
+    .contact-hero {
+        padding: 55px 15px;
+    }
+
+    .contact-section {
+        padding: 50px 12px;
+    }
+
+    .contact-note,
+    .contact-form-card {
+        padding: 28px 22px;
+    }
+
+}
