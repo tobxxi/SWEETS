@@ -1026,9 +1026,10 @@ body {
     margin-bottom: 20px;
 }
 
-.creditos-hero p {
+.creditos-hero p:last-child {
     max-width: 650px;
     margin: 0 auto;
+    font-size: 14px;
     line-height: 1.8;
 }
 
@@ -1063,8 +1064,10 @@ body {
 
 .creditos-card p,
 .creditos-card li {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
     line-height: 1.9;
-    font-size: 0.95rem;
+    color: var(--texto);
 }
 
 .creditos-card ul {
